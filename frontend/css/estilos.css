@@ -1,0 +1,207 @@
+/* css/estilos.css — Biblioteca Digital */
+/* Paleta: azul profundo + blanco + acentos dorados */
+
+:root {
+  --primario:   #1a3a5c;
+  --secundario: #2c6fad;
+  --acento:     #f0a500;
+  --fondo:      #f4f7fb;
+  --blanco:     #ffffff;
+  --texto:      #2d2d2d;
+  --gris:       #6c757d;
+  --peligro:    #dc3545;
+  --exito:      #28a745;
+  --borde:      #dee2e6;
+  --sombra:     0 4px 16px rgba(0,0,0,0.10);
+  --radio:      10px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  min-height: 100vh;
+}
+
+/* ── Header ─────────────────────────────────────────────── */
+header {
+  background: linear-gradient(135deg, var(--primario), var(--secundario));
+  color: var(--blanco);
+  padding: 24px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--sombra);
+}
+header .logo { display: flex; align-items: center; gap: 14px; }
+header .logo span { font-size: 2.4rem; }
+header h1 { font-size: 1.7rem; font-weight: 700; letter-spacing: 0.5px; }
+header p  { font-size: 0.85rem; opacity: 0.8; margin-top: 2px; }
+header .badge {
+  background: var(--acento);
+  color: var(--primario);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* ── Layout principal ───────────────────────────────────── */
+main {
+  max-width: 1100px;
+  margin: 36px auto;
+  padding: 0 20px;
+}
+
+/* ── Tarjeta genérica ───────────────────────────────────── */
+.card {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 28px 32px;
+  margin-bottom: 28px;
+}
+.card h2 {
+  font-size: 1.2rem;
+  color: var(--primario);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--fondo);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ── Barra de búsqueda ──────────────────────────────────── */
+.barra-busqueda {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+.barra-busqueda input {
+  flex: 1;
+  padding: 10px 16px;
+  border: 2px solid var(--borde);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border 0.2s;
+}
+.barra-busqueda input:focus { outline: none; border-color: var(--secundario); }
+
+/* ── Botones ────────────────────────────────────────────── */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-primario  { background: var(--secundario); color: var(--blanco); }
+.btn-primario:hover  { background: var(--primario); }
+.btn-acento    { background: var(--acento); color: var(--primario); }
+.btn-acento:hover    { filter: brightness(1.08); }
+.btn-peligro   { background: var(--peligro); color: var(--blanco); }
+.btn-peligro:hover   { filter: brightness(1.1); }
+.btn-exito     { background: var(--exito); color: var(--blanco); }
+.btn-exito:hover     { filter: brightness(1.1); }
+.btn-sm { padding: 6px 12px; font-size: 0.82rem; }
+
+/* ── Formulario ─────────────────────────────────────────── */
+.grid-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.campo { display: flex; flex-direction: column; gap: 6px; }
+.campo label { font-size: 0.85rem; font-weight: 600; color: var(--primario); }
+.campo input, .campo select {
+  padding: 10px 14px;
+  border: 2px solid var(--borde);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border 0.2s;
+}
+.campo input:focus, .campo select:focus { outline: none; border-color: var(--secundario); }
+.campo.full { grid-column: 1 / -1; }
+.acciones-form {
+  margin-top: 18px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* ── Tabla de libros ────────────────────────────────────── */
+.tabla-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+thead tr { background: var(--primario); color: var(--blanco); }
+thead th { padding: 12px 16px; text-align: left; }
+tbody tr { border-bottom: 1px solid var(--borde); transition: background 0.15s; }
+tbody tr:hover { background: #eef4fb; }
+tbody td { padding: 12px 16px; vertical-align: middle; }
+.badge-disp {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.badge-si  { background: #d4edda; color: #155724; }
+.badge-no  { background: #f8d7da; color: #721c24; }
+
+.acciones-tabla { display: flex; gap: 6px; }
+
+/* ── Notificaciones ─────────────────────────────────────── */
+.toast {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  padding: 14px 22px;
+  border-radius: var(--radio);
+  color: var(--blanco);
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: var(--sombra);
+  z-index: 999;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.35s;
+  max-width: 320px;
+}
+.toast.show { opacity: 1; transform: translateY(0); }
+.toast.exito  { background: var(--exito); }
+.toast.error  { background: var(--peligro); }
+
+/* ── Estado vacío ───────────────────────────────────────── */
+.vacio {
+  text-align: center;
+  padding: 40px;
+  color: var(--gris);
+  font-size: 1rem;
+}
+.vacio span { font-size: 2.5rem; display: block; margin-bottom: 10px; }
+
+/* ── Footer ─────────────────────────────────────────────── */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--gris);
+  font-size: 0.82rem;
+  border-top: 1px solid var(--borde);
+  margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+  header { flex-direction: column; gap: 12px; text-align: center; }
+  .grid-form { grid-template-columns: 1fr; }
+  .campo.full { grid-column: 1; }
+}

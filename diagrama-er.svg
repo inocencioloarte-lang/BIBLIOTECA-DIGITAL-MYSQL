@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" font-family="Segoe UI, sans-serif">
+
+  <!-- Fondo -->
+  <rect width="600" height="420" fill="#f4f7fb" rx="12"/>
+
+  <!-- Título -->
+  <text x="300" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#1a3a5c">Diagrama Entidad-Relación — Biblioteca Digital</text>
+
+  <!-- ── Tabla LIBROS ─────────────────────────────── -->
+  <!-- Encabezado -->
+  <rect x="180" y="60" width="240" height="36" rx="8" fill="#1a3a5c"/>
+  <text x="300" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">📚 LIBROS</text>
+
+  <!-- Cuerpo -->
+  <rect x="180" y="96" width="240" height="240" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="1.5"/>
+
+  <!-- Filas de atributos -->
+  <!-- id PK -->
+  <rect x="180" y="96" width="240" height="34" fill="#eef4fb"/>
+  <text x="200" y="118" font-size="12" fill="#1a3a5c" font-weight="700">🔑 id</text>
+  <text x="380" y="118" text-anchor="end" font-size="11" fill="#2c6fad">INTEGER · PK · AUTOINCREMENT</text>
+
+  <!-- titulo -->
+  <rect x="180" y="130" width="240" height="34" fill="#ffffff"/>
+  <line x1="180" y1="130" x2="420" y2="130" stroke="#dee2e6" stroke-width="1"/>
+  <text x="200" y="152" font-size="12" fill="#2d2d2d">titulo</text>
+  <text x="380" y="152" text-anchor="end" font-size="11" fill="#6c757d">TEXT · NOT NULL</text>
+
+  <!-- autor -->
+  <rect x="180" y="164" width="240" height="34" fill="#f9f9f9"/>
+  <line x1="180" y1="164" x2="420" y2="164" stroke="#dee2e6" stroke-width="1"/>
+  <text x="200" y="186" font-size="12" fill="#2d2d2d">autor</text>
+  <text x="380" y="186" text-anchor="end" font-size="11" fill="#6c757d">TEXT · NOT NULL</text>
+
+  <!-- anio -->
+  <rect x="180" y="198" width="240" height="34" fill="#ffffff"/>
+  <line x1="180" y1="198" x2="420" y2="198" stroke="#dee2e6" stroke-width="1"/>
+  <text x="200" y="220" font-size="12" fill="#2d2d2d">anio</text>
+  <text x="380" y="220" text-anchor="end" font-size="11" fill="#6c757d">INTEGER · NOT NULL</text>
+
+  <!-- categoria -->
+  <rect x="180" y="232" width="240" height="34" fill="#f9f9f9"/>
+  <line x1="180" y1="232" x2="420" y2="232" stroke="#dee2e6" stroke-width="1"/>
+  <text x="200" y="254" font-size="12" fill="#2d2d2d">categoria</text>
+  <text x="380" y="254" text-anchor="end" font-size="11" fill="#6c757d">TEXT · DEFAULT 'General'</text>
+
+  <!-- disponible -->
+  <rect x="180" y="266" width="240" height="34" fill="#ffffff"/>
+  <line x1="180" y1="266" x2="420" y2="266" stroke="#dee2e6" stroke-width="1"/>
+  <text x="200" y="288" font-size="12" fill="#2d2d2d">disponible</text>
+  <text x="380" y="288" text-anchor="end" font-size="11" fill="#6c757d">INTEGER · DEFAULT 1</text>
+
+  <!-- creado_en -->
+  <rect x="180" y="300" width="240" height="36" fill="#f9f9f9" rx="0"/>
+  <line x1="180" y1="300" x2="420" y2="300" stroke="#dee2e6" stroke-width="1"/>
+  <text x="200" y="322" font-size="12" fill="#2d2d2d">creado_en</text>
+  <text x="380" y="322" text-anchor="end" font-size="11" fill="#6c757d">TEXT · DEFAULT now()</text>
+
+  <!-- Borde tabla -->
+  <rect x="180" y="60" width="240" height="276" rx="8" fill="none" stroke="#1a3a5c" stroke-width="2"/>
+
+  <!-- ── Endpoints API ─────────────────────────────── -->
+  <rect x="30" y="360" width="540" height="48" rx="8" fill="#1a3a5c"/>
+  <text x="300" y="378" text-anchor="middle" font-size="11" font-weight="700" fill="#f0a500">🔗 Endpoints API REST</text>
+  <text x="300" y="396" text-anchor="middle" font-size="10" fill="#ffffff">GET /api/libros   ·   GET /api/libros/:id   ·   POST /api/libros   ·   PUT /api/libros/:id   ·   DELETE /api/libros/:id</text>
+
+</svg>
