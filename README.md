@@ -17,7 +17,7 @@ Sistema de gestión de libros con Node.js + Express + MySQL.
 Edita `backend/config/database.js` y ajusta:
 ```js
 user:     'root',    // tu usuario de MySQL
-password: '1234',    // tu contraseña de MySQL
+password: 'edi1998',    // tu contraseña de MySQL
 ```
 
 ### 3. Instalar dependencias e iniciar
